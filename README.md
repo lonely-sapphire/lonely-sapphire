@@ -10,5 +10,5 @@
   <img src="https://file.garden/Z1wsLskJxRiY2oPJ/limulady%20theme/icon.png" width=70>ㅤㅤㅤㅤㅤ<a href="https://youtu.be/8rviO33SZHQ?si=RbNQHK39_m1RXRji&t=43"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/limulady%20theme/text" /></a>
 </div>
 <br>
-<img src="https://file.garden/Z1wsLskJxRiY2oPJ/limulady%20theme/LimuIdle.gif" />
+<img src="https://file.garden/Z1wsLskJxRiY2oPJ/limulady%20theme/LimuIdle.gif" width=220 />
 <p align="center"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/limulady%20theme/divider2.png"></p>
