@@ -17,21 +17,19 @@
   <br>
  <img src="https://64.media.tumblr.com/3bd797ef788460ba7e57314a8e81b44f/99b94508bd20c7be-a1/s75x75_c1/f913a56ce7c10a2c98d0fbcd3d6f4d74a5449a77.gifv" width=20> did sys ; adhd + spld ꒰১ ໒꒱ int w caution/care . ۫ ·
 </div>
-<p>
-  <img align="left" src="https://file.garden/Z1wsLskJxRiY2oPJ/limulady%20theme/LimuIdle.gif" width=300 />
+    <p>
+    <img align="left" src="https://file.garden/Z1wsLskJxRiY2oPJ/limulady%20theme/LimuIdle.gif" width=300 />
+    <br /><br /> <!-- Adjust line breaks to vertically center the links -->
   
-  <br /><br /> <!-- Adjust line breaks to vertically center the links -->
-
   <a href="https://fluffle.cc/lonely-sapphire"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/limulady%20theme/fluffle.png" width=150></a>
-  <a href="https://drvanta-azure.straw.page"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/limulady%20theme/strawpage.png" width=180></a>
-  <br>
-  <br>
-  <br>
-  <a href="https://guns.lol/dr._vanta"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/limulady%20theme/gunslol.png" width=150></a>
-  <a href="https://chronosrebirth.atabook.org"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/limulady%20theme/atabook.png" width=150></a>
-</p>
-
-<!-- Clears the float so content below doesn't wrap weirdly -->
-<br clear="left" />
-
+    <a href="https://drvanta-azure.straw.page"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/limulady%20theme/strawpage.png" width=180></a>
+    <br>
+    <br>
+    <br>
+    <a href="https://guns.lol/dr._vanta"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/limulady%20theme/gunslol.png" width=150></a>
+    <a href="https://chronosrebirth.atabook.org"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/limulady%20theme/atabook.png" width=150></a>
+  </p>
+  
+  <!-- Clears the float so content below doesn't wrap weirdly -->
+  <br clear="left" />
 <p align="center"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/limulady%20theme/divider2.png"></p>
