@@ -10,10 +10,19 @@
   <img src="https://file.garden/Z1wsLskJxRiY2oPJ/limulady%20theme/icon.png" width=70>ㅤㅤㅤㅤㅤ<a href="https://youtu.be/8rviO33SZHQ?si=RbNQHK39_m1RXRji&t=43"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/limulady%20theme/text" /></a>
 </div>
 <br>
-<img src="https://file.garden/Z1wsLskJxRiY2oPJ/limulady%20theme/LimuIdle.gif" width=300 />
-<div align="center">
-  <a href="https://fluffle.cc/lonely-sapphire"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/limulady%20theme/fluffle.png" width=150></a> <a href="drvanta-azure.straw.page"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/limulady%20theme/strawpage.png" width=180></a>
+<p>
+  <img align="left" src="https://file.garden/Z1wsLskJxRiY2oPJ/limulady%20theme/LimuIdle.gif" width=300 />
+  
+  <br /><br /> <!-- Adjust line breaks to vertically center the links -->
+
+  <a href="https://fluffle.cc/lonely-sapphire"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/limulady%20theme/fluffle.png" width=150></a>
+  <a href="drvanta-azure.straw.page"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/limulady%20theme/strawpage.png" width=180></a>
   <br>
-  <a href="https://guns.lol/dr._vanta"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/limulady%20theme/gunslol.png" width=150></a> <a href="https://chronosrebirth.atabook.org"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/limulady%20theme/atabook.png" width=150></a>
-</div>
+  <a href="https://guns.lol/dr._vanta"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/limulady%20theme/gunslol.png" width=150></a>
+  <a href="https://chronosrebirth.atabook.org"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/limulady%20theme/atabook.png" width=150></a>
+</p>
+
+<!-- Clears the float so content below doesn't wrap weirdly -->
+<br clear="left" />
+
 <p align="center"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/limulady%20theme/divider2.png"></p>
