@@ -6,3 +6,5 @@
   <br>
 </div>
 <p align="center"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/limulady%20theme/divider1.png"></p>
+
+<p align="center"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/limulady%20theme/divider2.png"></p>
