@@ -16,7 +16,9 @@
   <br /><br /> <!-- Adjust line breaks to vertically center the links -->
 
   <a href="https://fluffle.cc/lonely-sapphire"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/limulady%20theme/fluffle.png" width=150></a>
-  <a href="drvanta-azure.straw.page"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/limulady%20theme/strawpage.png" width=180></a>
+  <a href="https://drvanta-azure.straw.page"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/limulady%20theme/strawpage.png" width=180></a>
+  <br>
+  <br>
   <br>
   <a href="https://guns.lol/dr._vanta"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/limulady%20theme/gunslol.png" width=150></a>
   <a href="https://chronosrebirth.atabook.org"><img src="https://file.garden/Z1wsLskJxRiY2oPJ/limulady%20theme/atabook.png" width=150></a>
