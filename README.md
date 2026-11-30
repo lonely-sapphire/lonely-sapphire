@@ -1,4 +1,4 @@
 <div align="center">
   <img src="https://file.garden/Z1wsLskJxRiY2oPJ/limulady%20theme/ezgif-3863055dcfa4aa6b.gif" width=450></img>
-  <img src="!https://komarev.com/ghpvc/?username=lonely-sapphire&color=5f0ca2&style=flat-square&label=days+da+master+has+been+gone+for">
+  <img src="https://komarev.com/ghpvc/?username=lonely-sapphire&color=5f0ca2&style=flat-square&label=days+da+master+has+been+gone+for">
 </div>
